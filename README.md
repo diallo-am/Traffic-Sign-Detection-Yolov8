@@ -4,13 +4,13 @@ This project implements a complete road sign detection system that combines comp
 
 ## Features
 
-- 🔍 Real-time road sign detection via webcam or video file
-- 🧠 Pretrained deep learning model (YOLOv8)
-- 🏷️ Classification of common traffic signs (e.g., speed limits, stop)
-- 🖼️ Support for image and video input
-- 💻 Optional integration with a dashboard interface (e.g., speedometer)
-- 📦 Easy to run with Python and OpenCV
-- ✅ Designed for embedded and desktop applications
+-  Real-time road sign detection via webcam or video file
+-  Pretrained deep learning model (YOLOv8)
+-  Classification of common traffic signs (e.g., speed limits, stop)
+-  Support for image and video input
+-  Optional integration with a dashboard interface (e.g., speedometer)
+-  Easy to run with Python and OpenCV
+-  Designed for embedded and desktop applications
 
 ## Getting Started
 
